@@ -1,0 +1,293 @@
+{
+ "week_end": "2026-11-27",
+ "headline": "エヌビディアCEO復帰でAI株買い戻し、米株は週5.6%高 新興国株も急反発",
+ "themes": [
+  {
+   "title": "フアン氏のエヌビディアCEO復帰 → AI・半導体株の買い戻しが世界へ",
+   "summary": "前の週に大きく売られたAI・半導体株が、23日のエヌビディアによるジェンスン・フアン氏のCEO復帰の発表をきっかけに買い戻されました。米国のナスダックとS&P500、半導体の大企業を多く含む新興国株、日経平均が大きく上がりました。週の半ばにはAIへの警戒が再燃して下げる場面もあり、報道では値動きの荒い1週間だったと伝えられています。",
+   "nodes": [
+    {
+     "id": "huang",
+     "type": "event",
+     "label": "エヌビディアがフアン氏のCEO復帰を発表、株価31%高",
+     "sources": [
+      "s1",
+      "s2"
+     ]
+    },
+    {
+     "id": "chips",
+     "type": "mechanism",
+     "label": "前週に売られたAI・半導体株が買い戻される"
+    },
+    {
+     "id": "n_nasdaq",
+     "type": "instrument",
+     "instrument": "nasdaq"
+    },
+    {
+     "id": "n_em",
+     "type": "instrument",
+     "instrument": "em"
+    },
+    {
+     "id": "n_nikkei",
+     "type": "instrument",
+     "instrument": "nikkei"
+    },
+    {
+     "id": "n_sp500",
+     "type": "instrument",
+     "instrument": "sp500"
+    }
+   ],
+   "edges": [
+    {
+     "from": "huang",
+     "to": "chips",
+     "short": "経営の不安が消え、売った株を買い戻す",
+     "explain": "時事通信によると、フアン氏は不倫問題で辞任していましたが、エヌビディアは23日朝に同氏のCEO（最高経営責任者）復帰を発表しました。前の週は経営の先行き不安から売られていたため、その反動も大きく出たと伝えています。株価は「この会社が将来どれだけ稼げそうか」という見通しで決まります。会社の顔である経営者がいなくなると、その見通しがぼやけるので、株は売られやすくなります。逆に不安の種が消えると、先に売っていた投資家が買い直します。これを「買い戻し」と呼びます。エヌビディアはこの日31.5%上がり、他の半導体株やAI関連株も急上昇したと時事通信は報じています。CNBCも、フアン氏の復帰でエヌビディアが31%上がったと伝えました。",
+     "sources": [
+      "s1",
+      "s2"
+     ]
+    },
+    {
+     "from": "chips",
+     "to": "n_nasdaq",
+     "short": "ハイテク株の多い指数が週6%超高",
+     "explain": "ナスダック総合指数は、ハイテク企業の株が大きな割合を占める株価指数です。そのため、AIや半導体の株が買われると指数全体が大きく上がります。時事通信によると、23日のナスダックは1471.83ポイント高と大きく上がりました。ただ、CNBCによると、エヌビディアなどAI関連株はその後、上昇分の一部を失いました。それでも週末27日にはメタやアマゾン、ブロードコムなどが上がり、CNBCはナスダックが週間で6%超上がり、4月以来の大きな上げになったと伝えています。大きく下がった翌週に大きく戻すのは、下げすぎたと考えた投資家が一斉に買いに回るためで、上げも下げも値動きが荒くなりやすいのです。",
+     "sources": [
+      "s1",
+      "s2"
+     ]
+    },
+    {
+     "from": "n_nasdaq",
+     "to": "n_sp500",
+     "short": "大型ハイテク株の上げが指数を押し上げ",
+     "explain": "S&P500は米国の代表的な大企業500社の株価指数で、会社の大きさ（時価総額）に応じて重みが付いています。エヌビディアなどのハイテク大企業はとても大きいので、それらが上がるとS&P500も強く引っぱられます。説明のための仮の数字で、指数の3割を占める株が10%上がれば、それだけで指数は3%上がる計算です。CNBCは、フアン氏の復帰でエヌビディアが31%上がったことが、23日のS&P500とナスダックを2025年4月以来の大きな上げに押し上げたと伝えました。S&P500は週間で5%超上がり、2025年4月以来の大きな上げとなったとしています。ブルームバーグも、AI株の上昇でS&P500が2025年4月以来の好調な1週間になったと報じています。",
+     "sources": [
+      "s2",
+      "s3"
+     ]
+    },
+    {
+     "from": "chips",
+     "to": "n_em",
+     "short": "半導体大国の台湾・韓国株に買いが連鎖",
+     "explain": "新興国株のETF（複数の株をまとめて買える上場投資信託）には、台湾や韓国、中国の企業が多く含まれます。台湾のTSMCや韓国のサムスン電子、SKハイニックスは、AI向けの半導体を作る世界的な大企業です。CNBCは、これらのアジアのハイテク株がエヌビディアの経営混乱の「巻き添え」で売られていたところから回復したと伝えました。TSMCは9.85%上がり、サムスン電子とSKハイニックスはそれぞれ6.7%上がったとしています。CNBCによると、この2社で韓国の株価指数の4割超を占めるため、指数は6%超上がりました。一部の大企業の重みが大きい指数では、その会社の値動きが指数全体を左右します。ブルームバーグも、フアン氏の復帰がAI関連株の買いを呼び戻し、新興国株が上がったと報じています。",
+     "sources": [
+      "s4",
+      "s5"
+     ]
+    },
+    {
+     "from": "chips",
+     "to": "n_nikkei",
+     "short": "米ハイテク株高が日本の半導体株に波及",
+     "explain": "日本は23日が祝日で休場だったため、米国株の急上昇は休み明けの24日の東京市場に持ち越されました。日本経済新聞によると、24日の日経平均は一時2800円高となりました。アドバンテストが一時16%高、東京エレクトロンも13%高まで買われ、ソフトバンクグループも上がりました。これらは半導体の検査や製造の装置、AIへの投資にかかわる会社で、エヌビディアの先行きと業績が結びついていると見られやすい銘柄です。記事では、エヌビディアの技術競争力への不安が後退し、AI相場の調整の最悪期は過ぎつつあるとの専門家の見方も紹介されています。なお、日経平均は金曜の値が取れなかったため、木曜（26日）までの値動きです。",
+     "sources": [
+      "s6"
+     ]
+    }
+   ],
+   "glossary": [
+    {
+     "term": "買い戻し",
+     "text": "値下がりを心配して売った株などを、不安が和らいだときに買い直すこと。前に大きく売られたものほど、買い戻しで大きく上がりやすくなります。"
+    },
+    {
+     "term": "時価総額",
+     "text": "株価×発行している株の数で計算する、会社の「市場での値段」。S&P500などは時価総額の大きい会社ほど指数への影響が大きくなります。"
+    }
+   ],
+   "focus": [
+    {
+     "instrument": "sp500",
+     "notes": [
+      {
+       "date": "2026-11-23",
+       "text": "エヌビディアがフアン氏のCEO復帰を発表"
+      }
+     ]
+    },
+    {
+     "instrument": "em",
+     "notes": [
+      {
+       "date": "2026-11-23",
+       "text": "台湾・韓国の半導体株に買い戻し"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "売られすぎの反動と新関税への受け止め → 欧州株が上昇",
+   "summary": "米国が25日、中国やEU、日本など14の国・地域に新しい関税を課す案を示しました。週の前半には関税やハイテク株への不安から欧州株も売られましたが、26日以降は新関税が恐れていたほど厳しくないとの見方や、大きく下げた株を拾う買いが広がり、欧州株と英国株が上がったと報じられています。",
+   "nodes": [
+    {
+     "id": "tariff",
+     "type": "event",
+     "label": "米国が14の国・地域への新関税案を発表",
+     "sources": [
+      "s7",
+      "s8"
+     ]
+    },
+    {
+     "id": "bargain",
+     "type": "mechanism",
+     "label": "「思ったほど悪くない」と、下げた株を拾う買い"
+    },
+    {
+     "id": "n_stoxx600",
+     "type": "instrument",
+     "instrument": "stoxx600"
+    },
+    {
+     "id": "n_ftse",
+     "type": "instrument",
+     "instrument": "ftse"
+    }
+   ],
+   "edges": [
+    {
+     "from": "tariff",
+     "to": "bargain",
+     "short": "悪い知らせが想定内なら買いが戻る",
+     "explain": "CNBCによると、米通商代表部（USTR）は25日、中国やEU、日本、インドなど14の国・地域に新たな関税を課す案を示しました。税率は多くが15〜20%で、すでにある関税に原則として上乗せしない仕組みのため、実際の上乗せは数ポイントにとどまるとされています。発効も少なくとも数カ月先です。株価は、悪い知らせそのものより「思っていたより悪いか、ましか」で動きやすい性質があります。最悪を恐れて先に売っていた人は、結果が想定ほどでなければ買い直します。CNBCは、英AJベルのアナリストが「トランプ関税の新たな一連の措置は恐れていたほど悪くない」と述べ、投資家がハイテク株急落後の「がれきの中で掘り出し物を探している」と表現したと伝えています。",
+     "sources": [
+      "s7",
+      "s8"
+     ]
+    },
+    {
+     "from": "bargain",
+     "to": "n_stoxx600",
+     "short": "ハイテク株主導で欧州株が全面高",
+     "explain": "STOXX600は、欧州の大中型株600社でつくる株価指数です。CNBCによると、26日の欧州市場では全業種・主要市場がそろって上がり、欧州のハイテク株の指数は2.5%上がりました。この指数は、AIバブルへの不安から今月これまでに約12%下げていました。大きく下げたものほど「割安になった」と考える人が増え、買いが戻りやすくなります。CNBCは27日朝も、火曜と水曜にハイテクと関税への不安で売られた後、投資家が株に戻り続けていると伝えました。なお、STOXX600は金曜の値が取れなかったため、木曜（26日）までの値動きです。",
+     "sources": [
+      "s8",
+      "s2"
+     ]
+    },
+    {
+     "from": "bargain",
+     "to": "n_ftse",
+     "short": "市場の動揺が落ち着き英国株も上昇",
+     "explain": "FTSE100は、ロンドン市場に上場する大企業100社の株価指数です。資源や金融、生活必需品などの会社が多く、ハイテク株の割合は小さめです。CNBCは26日、欧州では全業種・主要市場がそろって上がったと伝えました。ブルームバーグは26日、「荒れていた株式市場が落ち着き、英国株が上昇」との見出しで伝えました。市場全体の不安が和らぐと、リスクを避けて株を売っていた投資家が、国や業種を問わず株を買い戻しやすくなります。ただし、英国株が上がった理由に絞って詳しく伝える報道は限られています。",
+     "sources": [
+      "s8",
+      "s9"
+     ]
+    }
+   ],
+   "glossary": [
+    {
+     "term": "関税",
+     "text": "外国から入ってくる品物にかける税金。輸出する会社の売り上げや利益を減らすおそれがあるため、株価が下がる要因になりやすいとされます。"
+    }
+   ],
+   "focus": [
+    {
+     "instrument": "stoxx600",
+     "notes": [
+      {
+       "date": "2026-11-26",
+       "text": "新関税案の翌日、欧州株が全面高"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "others": [
+  {
+   "instrument": "gold",
+   "what": "金は25日にかけて下がり、CNBCによると一時1オンス3500ドルを下回って2025年9月以来の安値を付けました。その後、27日に大きく反発しました。",
+   "why_steps": [
+    "日本経済新聞は、前の営業日にかけて値を下げてきたため、27日は短期間で急に売られすぎたとみた買いが入りやすかったと伝えています。",
+    "CNBCは、米国の祝日で静かな相場になり、AIをめぐる市場の動揺が落ち着いて、金への売り圧力が和らいだと伝えました。",
+    "CNBCの別の記事は、ドルが22カ月ぶりの高値から下がったことが、貴金属の回復を後押しした可能性があるとしています。",
+    "報道が主に説明しているのは27日の反発です。週初め23日の上昇の理由を詳しく伝える報道は限られています。"
+   ],
+   "unclear": false,
+   "sources": [
+    "s10",
+    "s11",
+    "s2"
+   ]
+  }
+ ],
+ "quiz": "フアン氏が戻ってきただけで、エヌビディアだけでなく台湾や韓国、日本の株価まで大きく上がったのはなぜでしょう。「買い戻し」と「指数の中での会社の重み」という言葉を使って、自分の言葉で説明してみよう。",
+ "sources": [
+  {
+   "id": "s1",
+   "publisher": "時事通信",
+   "title": "ＮＹ株大幅反発、１４４７ドル高　フアン氏のエヌビディア復帰好感",
+   "url": "https://www.jiji.com/jc/article?k=2026112400130&g=int"
+  },
+  {
+   "id": "s2",
+   "publisher": "CNBC",
+   "title": "Dow rallies nearly 600 points to close out best week since 2022: Live updates",
+   "url": "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html"
+  },
+  {
+   "id": "s3",
+   "publisher": "ブルームバーグ",
+   "title": "S&P 500 Has Best Week Since April 2025 on AI Rally: Markets Wrap",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-26/asian-stock-futures-signal-gains-oil-climbs-again-markets-wrap"
+  },
+  {
+   "id": "s4",
+   "publisher": "CNBC",
+   "title": "Asian tech stocks recover from ‘collateral damage’ of Jensen Huang’s departure",
+   "url": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-asia-chip-stocks.html"
+  },
+  {
+   "id": "s5",
+   "publisher": "ブルームバーグ",
+   "title": "Emerging Market Stocks Rally as Huang’s Return Revives AI Trade",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-24/emerging-market-stocks-rally-as-huang-s-return-revives-ai-trade"
+  },
+  {
+   "id": "s6",
+   "publisher": "日本経済新聞",
+   "title": "日経平均株価、一時2800円高 米国株急伸で5万9000円台回復",
+   "url": "https://www.nikkei.com/article/DGXZQOUB240EV0U6A121C2000000/"
+  },
+  {
+   "id": "s7",
+   "publisher": "CNBC",
+   "title": "U.S. proposes new tariffs on 14 trading partners, including China and the EU",
+   "url": "https://www.cnbc.com/2026/11/25/us-tariffs-trump-section-301.html"
+  },
+  {
+   "id": "s8",
+   "publisher": "CNBC",
+   "title": "Global stocks rally as investors shrug off U.S. tariffs and AI jitters to 'fish for bargains'",
+   "url": "https://www.cnbc.com/amp/2026/11/26/stock-markets-today-.html"
+  },
+  {
+   "id": "s9",
+   "publisher": "ブルームバーグ",
+   "title": "FTSE 100 Live Updates: UK Stocks Jump as Volatile Stock Markets Cool",
+   "url": "https://www.bloomberg.com/news/live-blog/2026-11-26/ftse-100-live-updates-pound-bonds-dollar-ai-stocks-gold-prices-tube-strike-boe-report-what-s-moving-uk-markets-right-now-markets-today"
+  },
+  {
+   "id": "s10",
+   "publisher": "日本経済新聞",
+   "title": "NY商品、原油反落 持ち高調整の売り 金は反発",
+   "url": "https://www.nikkei.com/article/DGXZQOFL27BVR0X21C26A1000000/"
+  },
+  {
+   "id": "s11",
+   "publisher": "CNBC",
+   "title": "Gold ticks up after hitting 15-month low; Fed outlook in focus",
+   "url": "https://cnbc.com/2026/11/27/gold-metals-silver-markets-federal-reserve.html"
+  }
+ ]
+}
