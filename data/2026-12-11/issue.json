@@ -1,0 +1,321 @@
+{
+ "week_end": "2026-12-11",
+ "headline": "AI投資の資金不安と利上げ観測で米株3%安 中東の緊張緩和で原油急落",
+ "themes": [
+  {
+   "title": "AI投資の資金繰り不安と利上げ観測 → 世界の株安、米国債に資金",
+   "summary": "米連邦準備制度理事会（FRB）が9日に利上げし、来年も2回の利上げを見込むと示しました。10日にはAI向けデータセンターを建てる会社が資金集めのため工事を止めたと伝わり、AI投資への不安が再燃しました。米国株は1日で3%近く下げ、アジアの半導体株にも売りが広がりました。株から逃げたお金が米国債に向かい、長期金利は下がりました。",
+   "nodes": [
+    {
+     "id": "nscale",
+     "type": "event",
+     "label": "AIデータセンターを建てるNscaleが資金集めのため工事を一時停止",
+     "sources": [
+      "s1",
+      "s2",
+      "s11"
+     ]
+    },
+    {
+     "id": "fed",
+     "type": "event",
+     "label": "FRBが利上げ、2027年も2回の利上げを予想",
+     "sources": [
+      "s3",
+      "s4"
+     ]
+    },
+    {
+     "id": "ai_fear",
+     "type": "mechanism",
+     "label": "AIへの巨額投資を続けられるのかと不安が再燃"
+    },
+    {
+     "id": "hike_view",
+     "type": "mechanism",
+     "label": "高い金利が長く続くとの見方が強まる"
+    },
+    {
+     "id": "n_nasdaq",
+     "type": "instrument",
+     "instrument": "nasdaq"
+    },
+    {
+     "id": "n_sp500",
+     "type": "instrument",
+     "instrument": "sp500"
+    },
+    {
+     "id": "n_em",
+     "type": "instrument",
+     "instrument": "em"
+    },
+    {
+     "id": "n_us10y",
+     "type": "instrument",
+     "instrument": "us10y"
+    }
+   ],
+   "edges": [
+    {
+     "from": "nscale",
+     "to": "ai_fear",
+     "short": "AI投資のお金が続くのか不安に",
+     "explain": "CNBCなどによると、エヌビディアが出資するNscaleは10日、米ウェストバージニア州のデータセンターの工事を、資金を集める間いったん止めると発表しました。日経新聞も、ネオクラウド（AI向けの計算能力を貸し出す新しい事業者）のデータセンター建設の遅れをきっかけに、AI投資への懸念が再燃したと伝えています。AIの開発には巨大な計算設備が必要で、その建設には借金や出資で集めた莫大なお金が使われています。たとえるなら、建設中のビルの工事が「お金が足りないので一時中断」となれば、ほかの現場も大丈夫なのかと心配になります。同じように、1社のつまずきが「AIへの投資ブームはこのまま続けられるのか」という疑問を市場全体に広げたと受け止められています。",
+     "sources": [
+      "s1",
+      "s2",
+      "s11"
+     ]
+    },
+    {
+     "from": "fed",
+     "to": "hike_view",
+     "short": "利上げが来年も続くとの見方",
+     "explain": "CNBCによると、FRBは9日、政策金利を0.25%引き上げて4〜4.25%にし、2027年にも少なくとも2回の利上げを見込むと示しました。9月時点の予想より1回多い数です。NBCニュースによると、11月の米国の消費者物価は前の年より3.7%高く、物価上昇がなかなか収まらないことが利上げを続けるとの見方を支えました。中央銀行は、物価が上がりすぎると金利を上げます。お金を借りるときの利息が高くなると、企業も家計も借りて使うのを控えるので、モノへの需要が落ち着き、物価の上昇が抑えられるという仕組みです。",
+     "sources": [
+      "s3",
+      "s4"
+     ]
+    },
+    {
+     "from": "ai_fear",
+     "to": "n_nasdaq",
+     "short": "AI関連の多いナスダックが急落",
+     "explain": "ロイター電を載せた日経アジアによると、10日はNscaleの発表がAI関連株に打撃となり、ナスダック総合指数は3.03%下げました。CNBCとNBCニュースは、エヌビディア株が10日に5%超下がったと伝えています。ナスダックはハイテク企業の比率が高い指数です。AI関連の会社の株価には「これから何年も大きく稼ぐはずだ」という期待が多く含まれています。その期待の前提である「投資のお金が回り続けること」に疑問が出ると、期待の分だけ株価が大きく下がりやすくなります。なお、CNBCによると11日は1%ほど反発しましたが、週では下落となりました。",
+     "sources": [
+      "s1",
+      "s2",
+      "s12",
+      "s4"
+     ]
+    },
+    {
+     "from": "ai_fear",
+     "to": "n_sp500",
+     "short": "AI不安が市場全体の売りに",
+     "explain": "日経アジアによると、S&P500は10日に2.91%下げ、恐怖指数と呼ばれるVIX（株価の振れ幅への予想を表す指数）は26.23まで上がりました。CNBCによると、S&P500の500社のうち474社が下げ、今年いちばん多くの銘柄が値下がりした日になりました。S&P500は米国の大企業500社の株価をまとめた指数で、いまはAIに関わる大型株の比重が大きくなっています。そのため、AI関連株が崩れると指数全体が引きずられます。さらに不安が広がると、AIと直接関係のない株まで「いったん売っておこう」という動きが出やすくなります。",
+     "sources": [
+      "s2",
+      "s12"
+     ]
+    },
+    {
+     "from": "hike_view",
+     "to": "n_sp500",
+     "short": "金利が高いと株の魅力が下がる",
+     "explain": "日経アジアによると、根強いインフレとFRBの引き締めへの警戒が幅広い売りにつながり、市場関係者は「FRBの引き締めの道筋がきついことによる景気減速の懸念」を指摘しました。金利が上がると株が下がりやすい理由は2つあります。1つ目は、会社がお金を借りるコストが増え、利益が減りやすくなることです。2つ目は、比べる相手の魅力が増すことです。仮に国債で年5%の利息が確実にもらえるなら、値下がりのリスクがある株を無理に持つ理由は薄れます。逆に金利が下がる局面では、株が見直されやすくなります。",
+     "sources": [
+      "s2"
+     ]
+    },
+    {
+     "from": "ai_fear",
+     "to": "n_em",
+     "short": "アジアの半導体株に売りが波及",
+     "explain": "NBCニュースによると、11日のアジア市場では台湾株が5.3%、韓国株が5.4%下がり、ハイテク株への大量の売りが下げを主導しました。みずほ銀行は「AIのインフラ投資の資金への疑念」を挙げています。ブルームバーグも7日、台湾の半導体株の下落が新興国株の指数を押し下げたと報じました。新興国株の指数では、台湾や韓国の半導体メーカーが大きな割合を占めています。これらの会社はAI向けの半導体を作っているため、AI投資が減るかもしれないとなると、真っ先に売られやすいのです。なお、この新興国株ETFは米国の市場で取引されるため、10日の米国株の急落と同じ日に大きく下げています。",
+     "sources": [
+      "s4",
+      "s5"
+     ]
+    },
+    {
+     "from": "n_sp500",
+     "to": "n_us10y",
+     "short": "株から米国債へお金が避難",
+     "explain": "CNBCによると、11日はAI関連株の売りがウォール街から世界に広がる中で、投資家が国債に向かい、米10年国債の利回りは2週間ぶりの低さになりました。市場関係者は「安全を求める動きが利回りを押し下げている」と話しています。国債は国がお金を借りるときに発行する証券で、利息と元本がほぼ確実に払われるため、不安なときの避難先になります。国債を買う人が増えると国債の値段が上がります。決まった利息に対して高い値段を払うことになるので、買った人が受け取る利回り（投資額に対する利息の割合）は下がります。値段と利回りは逆に動くのです。",
+     "sources": [
+      "s6"
+     ]
+    },
+    {
+     "from": "hike_view",
+     "to": "n_us10y",
+     "short": "利上げなのに長期金利は低下",
+     "explain": "CNBCによると、利上げのあった9日、米10年国債の利回りは0.05ポイントほど下がりました。投資家が「中央銀行の一連の利上げが物価高を抑えるだろう」と見込んだためと伝えています。直感に反するようですが、長い期間の金利には「この先の物価がどれだけ上がるか」の予想が含まれています。仮に毎年の物価上昇が3%と予想されれば、貸す側はそれ以上の利回りを求めます。利上げで将来の物価上昇が抑えられると見込まれれば、その分を上乗せする必要が小さくなり、長期金利は下がりやすくなります。短期の金利は政策金利に、長期の金利は将来の予想に動かされやすいのです。",
+     "sources": [
+      "s7"
+     ]
+    }
+   ],
+   "glossary": [
+    {
+     "term": "利上げ",
+     "text": "中央銀行が、銀行どうしでお金を貸し借りするときの基準の金利（政策金利）を引き上げること。お金を借りにくくして景気の過熱や物価の上がりすぎを抑えます。"
+    },
+    {
+     "term": "利回り",
+     "text": "投資したお金に対して、1年あたりどれだけの利息や収益が得られるかの割合。国債では値段が上がると利回りが下がり、値段が下がると利回りが上がります。"
+    },
+    {
+     "term": "ネオクラウド",
+     "text": "AIの開発に必要な計算能力（半導体を大量に並べたデータセンター）を貸し出す、新しいタイプの事業者。"
+    }
+   ],
+   "focus": [
+    {
+     "instrument": "sp500",
+     "notes": [
+      {
+       "date": "2026-12-09",
+       "text": "FRBが利上げ、来年2回の利上げを予想"
+      },
+      {
+       "date": "2026-12-10",
+       "text": "Nscaleが工事停止、2.91%安"
+      }
+     ]
+    },
+    {
+     "instrument": "us10y",
+     "notes": [
+      {
+       "date": "2026-12-09",
+       "text": "利上げの日に長期金利は低下"
+      },
+      {
+       "date": "2026-12-11",
+       "text": "株安で国債に資金、2週間ぶり低水準"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "中東の緊張が和らぐとの見方 → 原油が4カ月ぶり安値",
+   "summary": "イスラエルでネタニヤフ首相が退陣し、米下院ではイランへの攻撃を止めるよう求める決議が可決されました。中東での戦闘が収まるとの見方が広がり、原油の供給が途切れる心配が薄れたことで、原油先物は11日に5.8%下げ、8月以来の安値になりました。",
+   "nodes": [
+    {
+     "id": "mideast",
+     "type": "event",
+     "label": "イスラエルで政権交代、米下院がイラン攻撃停止を求める決議",
+     "sources": [
+      "s8",
+      "s10"
+     ]
+    },
+    {
+     "id": "premium",
+     "type": "mechanism",
+     "label": "供給が途切れる不安が薄れ、価格の上乗せ分がはげる"
+    },
+    {
+     "id": "n_wti",
+     "type": "instrument",
+     "instrument": "wti"
+    }
+   ],
+   "edges": [
+    {
+     "from": "mideast",
+     "to": "premium",
+     "short": "戦闘が収まるとの見方が広がる",
+     "explain": "日経新聞によると、米下院は10日、議会の承認がない限りイランへの攻撃を停止するよう求める決議案を可決しました。1月からの新しい議会では攻撃停止を求める民主党が上下両院で多数派になるため、再攻撃は難しくなるとみられています。イスラエルではネタニヤフ氏が退陣し、アイゼンコット元参謀総長が新しい首相になりました。CNBCは、新首相はイランへの攻撃再開を求める声から距離を置く可能性があると伝えています。中東は世界の原油の大産地で、戦闘が続くとタンカーの通り道がふさがれる心配があります。その心配の分、原油価格には「もしものときの上乗せ」が含まれていました。",
+     "sources": [
+      "s8",
+      "s10"
+     ]
+    },
+    {
+     "from": "premium",
+     "to": "n_wti",
+     "short": "上乗せ分がはげて原油が急落",
+     "explain": "日経新聞と時事通信によると、WTI原油先物は11日に一時75ドル台まで下げ、約4カ月ぶりの安値を付けました。終値は前日より5.8%安い77.20ドルです。CNBCは、2つの出来事が3月から相場を支えてきた地政学リスクの上乗せ分を削ったと伝えています。ただ、市場関係者は「市場が織り込んでいるのは平和の可能性であって、平和そのものではない」とも話しています。保険にたとえると分かりやすいです。事故が起きそうなときは保険料が高くなり、危険が減ると下がります。原油の「上乗せ分」も同じで、危険が減ったと受け止められると、その分だけ値段が下がります。",
+     "sources": [
+      "s8",
+      "s9",
+      "s10"
+     ]
+    }
+   ],
+   "glossary": [],
+   "focus": [
+    {
+     "instrument": "wti",
+     "notes": [
+      {
+       "date": "2026-12-11",
+       "text": "中東の緊張緩和観測で5.8%安、4カ月ぶり安値"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "others": [],
+ "quiz": "FRBが利上げしたのに、米国の長期金利（10年国債の利回り）が下がったのはなぜでしょう。「将来の物価の予想」と「株から国債へのお金の移動」という2つの言葉を使って説明してみよう。",
+ "sources": [
+  {
+   "id": "s1",
+   "publisher": "CNBC",
+   "title": "Stock market news for Dec. 11, 2026",
+   "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+  },
+  {
+   "id": "s2",
+   "publisher": "日経アジア（ロイター）",
+   "title": "US stocks tumble 3% as AI fears jolt tech, more rate hikes seen",
+   "url": "https://asia.nikkei.com/business/markets/us-stocks-tumble-3-as-ai-fears-jolt-tech-more-rate-hikes-seen"
+  },
+  {
+   "id": "s3",
+   "publisher": "CNBC",
+   "title": "S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge",
+   "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+  },
+  {
+   "id": "s4",
+   "publisher": "NBCニュース",
+   "title": "Market sell-off in Asia as anxiety grows over inflation report and AI",
+   "url": "https://www.nbcnews.com/world/asia/market-sell-asia-anxiety-grows-inflation-report-ai-rcna614033"
+  },
+  {
+   "id": "s5",
+   "publisher": "ブルームバーグ",
+   "title": "Tech Rout Drags EM Stock Benchmark Lower, Masks Gains Elsewhere",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/emerging-market-stocks-decline-for-second-day-on-tech-concerns"
+  },
+  {
+   "id": "s6",
+   "publisher": "CNBC",
+   "title": "Treasury yields slide as investors seek shelter from stock sell-off",
+   "url": "https://www.cnbc.com/2026/12/11/treasury-yields-bonds-fed.html"
+  },
+  {
+   "id": "s7",
+   "publisher": "CNBC",
+   "title": "10-year Treasury yield falls as investors bet more hikes from the Fed will knock out inflation",
+   "url": "https://www.cnbc.com/2026/12/09/treasury-yields-bonds-fed.html"
+  },
+  {
+   "id": "s8",
+   "publisher": "日本経済新聞",
+   "title": "NY商品、原油大幅続落 中東の衝突和らぐとの見方で 金は続落",
+   "url": "https://www.nikkei.com/article/DGXZQOFL11CS90R11C26A2000000/"
+  },
+  {
+   "id": "s9",
+   "publisher": "時事通信",
+   "title": "ＮＹ原油、一時７５ドル台＝４カ月ぶり安値、中東緊張の緩和期待",
+   "url": "https://sp.m.jiji.com/article/show/3930765"
+  },
+  {
+   "id": "s10",
+   "publisher": "CNBC",
+   "title": "Oil falls after U.S. House vote to curb Iran war, Netanyahu ouster",
+   "url": "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html"
+  },
+  {
+   "id": "s11",
+   "publisher": "日本経済新聞",
+   "title": "NY株ハイライト 米株急落、ネオクラウド不安で立ち込める暗雲",
+   "url": "https://www.nikkei.com/article/DGXZQOFL10CIV0Q6A211C2000000/"
+  },
+  {
+   "id": "s12",
+   "publisher": "CNBC",
+   "title": "Tech sell-off hits global stocks and oil plunges to multi-month lows",
+   "url": "https://www.cnbc.com/2026/12/11/briefing-room-tech-selloff-stocks.html"
+  }
+ ]
+}
