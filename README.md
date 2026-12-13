@@ -114,11 +114,11 @@ Claude の Web 検索には制約があります（2026年11月に確認）。
 
 | 項目 | 設定 |
 |---|---|
-| リポジトリ | `Asobi-Claude/market-weekly`（公開） |
+| リポジトリ | `Asobi-Kobo/market-weekly`（公開） |
 | スケジュール | `0 23 * * 5`（UTC）＝ 毎週土曜 8:00 JST |
 | プロンプト | `prompts/weekly.md の手順に正確に従ってください。` |
 | 環境変数 | `LINE_CHANNEL_ACCESS_TOKEN`, `LINE_USER_ID`（旬LINE と同じ値） |
-| ネットワーク | `api.line.me`, `query1.finance.yahoo.com`, `asobi-claude.github.io` と、Web 検索・記事の閲覧を許可 |
+| ネットワーク | `api.line.me`, `query1.finance.yahoo.com`, `asobi-kobo.github.io` と、Web 検索・記事の閲覧を許可 |
 | 権限 | `master` への push を許可 |
 
 > トークンは秘密情報です。このリポジトリは公開なので、ファイルやコミットに絶対に入れないでください。
